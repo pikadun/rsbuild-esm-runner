@@ -1,0 +1,13 @@
+{
+  "name": "repro-esm-default",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "node": "rsbuild build && node dist/index.js",
+    "rsbuild": "node --experimental-vm-modules server.mjs"
+  },
+  "dependencies": {
+    "@rsbuild/core": "beta",
+    "esm-pkg": "file:./esm-pkg"
+  }
+}

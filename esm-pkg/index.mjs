@@ -1,0 +1,4 @@
+export const name = 'esm-pkg';
+export default function hello() {
+  return 'hello from esm-pkg';
+}
